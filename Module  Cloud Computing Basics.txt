@@ -1,0 +1,148 @@
+Module 1: Cloud Computing Basics
+
+What is Cloud Computing?
+Advantages of Cloud
+Cloud Service Models (IaaS, PaaS, SaaS)
+Deployment Models (Public, Private, Hybrid)
+Virtualization Basics
+
+Module 2: AWS Fundamentals
+
+Introduction to AWS
+AWS Global Infrastructure
+Regions
+Availability Zones
+Edge Locations
+AWS Free Tier
+AWS Shared Responsibility Model
+
+Module 3: Identity and Access Management (IAM)
+
+Users
+Groups
+Roles
+Policies
+MFA
+IAM Best Practices
+
+Module 4: AWS Compute Services
+
+EC2 (Elastic Compute Cloud)
+AMI (Amazon Machine Image)
+Instance Types
+Security Groups
+Key Pairs
+Elastic IP
+Auto Scaling
+
+Module 5: AWS Storage Services
+
+S3 (Simple Storage Service)
+EBS (Elastic Block Store)
+EFS (Elastic File System)
+Storage Classes
+Versioning
+Lifecycle Policies
+
+Module 6: AWS Networking
+
+VPC
+Subnets
+Route Tables
+Internet Gateway
+NAT Gateway
+Security Groups
+NACL (Network ACL)
+VPC Peering
+
+Module 7: Load Balancing
+
+Application Load Balancer (ALB)
+Network Load Balancer (NLB)
+Target Groups
+Health Checks
+
+Module 8: DNS & CDN
+
+Route 53
+Domain Registration
+Hosted Zones
+CloudFront
+
+Module 9: Database Services
+
+RDS
+MySQL on AWS
+PostgreSQL
+Aurora
+DynamoDB
+Backup & Restore
+
+Module 10: Monitoring & Logging
+
+CloudWatch
+CloudTrail
+AWS Config
+Alarms
+Logs
+
+Module 11: Security Services
+
+KMS (Key Management Service)
+Secrets Manager
+AWS Shield
+AWS WAF
+Encryption
+
+Module 12: Serverless Computing
+
+AWS Lambda
+API Gateway
+EventBridge
+Step Functions
+
+Module 13: Containers
+
+Docker Basics
+ECS
+ECR
+EKS
+Kubernetes Basics
+
+Module 14: Infrastructure as Code
+
+CloudFormation
+Terraform Basics
+
+Module 15: DevOps on AWS
+
+CI/CD Concepts
+Jenkins
+CodeCommit
+CodeBuild
+CodeDeploy
+CodePipeline
+
+Module 16: Cost Management
+
+AWS Pricing
+Cost Explorer
+AWS Budgets
+Billing Dashboard
+
+Module 17: Backup & Disaster Recovery
+
+Snapshots
+AWS Backup
+Recovery Strategies
+
+Module 18: AWS Projects
+
+
+Launch EC2 Linux Server
+Host Website on S3
+Create Custom VPC
+Configure Load Balancer
+Auto Scaling Setup
+WordPress on AWS
+CI/CD Pipeline Deployment
